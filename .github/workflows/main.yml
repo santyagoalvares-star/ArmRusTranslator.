@@ -29,7 +29,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -q "ArmRusTranslator_Source_v1.49.0(1).zip"
+          unzip -q "ArmRusTranslator_Source_v1.49.1.zip"
           echo "PROJECT_DIR=." >> $GITHUB_ENV
 
       - name: Setup Android SDK
